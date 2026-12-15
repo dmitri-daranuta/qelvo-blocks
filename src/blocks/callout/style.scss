@@ -1,0 +1,15 @@
+@use "../../styles/abstracts/breakpoints" as *;
+
+// Every preset has a fallback: the active theme may not define these slugs.
+.wp-block-qelvo-callout {
+	border-inline-start: 0.25em solid currentcolor;
+	padding-inline-start: var(--wp--preset--spacing--40, 1rem);
+
+	@include from(lg) {
+		padding-inline-start: var(--wp--preset--spacing--50, 1.5rem);
+	}
+
+	.wp-block-qelvo-callout__message {
+		margin: 0;
+	}
+}

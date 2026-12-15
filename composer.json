@@ -1,0 +1,53 @@
+{
+	"name": "dmitri-daranuta/qelvo-blocks",
+	"type": "wordpress-plugin",
+	"description": "A WordPress starter plugin with one folder per Gutenberg block.",
+	"keywords": [
+		"wordpress",
+		"plugin",
+		"gutenberg",
+		"blocks",
+		"boilerplate"
+	],
+	"homepage": "https://github.com/dmitri-daranuta/qelvo-blocks",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "Dmitri Daranuta",
+			"homepage": "https://github.com/dmitri-daranuta"
+		}
+	],
+	"require": {
+		"php": ">=8.3"
+	},
+	"require-dev": {
+		"brain/monkey": "^2.8",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"phpunit/phpunit": "^12.5",
+		"wp-cli/i18n-command": "^3.1",
+		"wp-coding-standards/wpcs": "^3.1"
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Qelvo_Blocks\\Tests\\": "tests/php/"
+		}
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
+		"platform": {
+			"php": "8.3"
+		},
+		"sort-packages": true
+	},
+	"scripts": {
+		"lint:php": "phpcs",
+		"format:php": "phpcbf",
+		"test": "phpunit -c tests/php/phpunit.xml.dist",
+		"make-pot": "wp i18n make-pot . languages/qelvo-blocks.pot --domain=qelvo-blocks --exclude=node_modules,vendor,src,tests",
+		"make-mo": "wp i18n make-mo languages",
+		"make-json": "wp i18n make-json languages"
+	}
+}

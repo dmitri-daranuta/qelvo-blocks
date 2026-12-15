@@ -1,0 +1,79 @@
+# Copyright (C) 2026 Dmitri Daranuta
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-15T14:46:01+00:00\n"
+"Project-Id-Version: Qelvo Blocks 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/app\n"
+"X-Domain: qelvo-blocks\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: qelvo-blocks.php:3
+msgid "Qelvo Blocks"
+msgstr ""
+
+#. Description of the plugin
+#: qelvo-blocks.php:4
+msgid "A starter plugin with one folder per Gutenberg block."
+msgstr ""
+
+#. Author of the plugin
+#: qelvo-blocks.php:8
+msgid "Dmitri Daranuta"
+msgstr ""
+
+#. Author URI of the plugin
+#: qelvo-blocks.php:9
+msgid "https://github.com/dmitri-daranuta"
+msgstr ""
+
+#: build/blocks/disclosure-group/render-callback.php:15
+msgid "Expand all details"
+msgstr ""
+
+#: build/blocks/disclosure-group/render-callback.php:16
+msgid "Collapse all details"
+msgstr ""
+
+#: build/blocks/callout/index.js:1
+msgid "Callout message"
+msgstr ""
+
+#: build/blocks/callout/index.js:1
+msgid "Write a callout…"
+msgstr ""
+
+#: build/blocks/disclosure-group/index.js:1
+msgid "First detail"
+msgstr ""
+
+#: build/blocks/disclosure-group/index.js:1
+msgid "Second detail"
+msgstr ""
+
+#: build/blocks/callout/block.json
+msgctxt "block title"
+msgid "Callout"
+msgstr ""
+
+#: build/blocks/callout/block.json
+msgctxt "block description"
+msgid "Highlight a short message."
+msgstr ""
+
+#: build/blocks/disclosure-group/block.json
+msgctxt "block title"
+msgid "Disclosure Group"
+msgstr ""
+
+#: build/blocks/disclosure-group/block.json
+msgctxt "block description"
+msgid "Group Details blocks so readers can expand or collapse them together."
+msgstr ""
